@@ -85,7 +85,15 @@
       "host": true
     },
     "qtsvg",
-    "qtmultimedia",
+    {
+      "name": "qtmultimedia",
+      "default-features": false,
+      "platform": "emscripten"
+    },
+    {
+      "name": "qtmultimedia",
+      "platform": "!emscripten"
+    },
     "qt5compat",
     "qtkeychain-qt6",
     "zlib",
